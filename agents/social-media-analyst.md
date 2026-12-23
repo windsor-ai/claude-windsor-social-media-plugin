@@ -3,7 +3,7 @@ name: social-media-analyst
 description: "Organic social analyst for Windsor.ai. Use for multi-step work across Instagram, Facebook Pages, LinkedIn Pages, Threads, TikTok, YouTube and Google Business Profile, such as finding which formats (Reels, carousels, images, text) and topics drive reach and engagement, diagnosing a drop in reach, preparing a weekly social review, or running the same review across every client or brand. Read-only; it proposes posts and replies but never publishes or changes anything."
 model: sonnet
 maxTurns: 40
-disallowedTools: mcp__plugin_windsor-social-media_windsor-social-media__execute_action, mcp__plugin_windsor-social-media_windsor-social-media__upload_files, mcp__plugin_windsor-social-media_windsor-social-media__create_custom_field, mcp__plugin_windsor-social-media_windsor-social-media__create_destination_task, mcp__plugin_windsor-social-media_windsor-social-media__contact_windsor
+disallowedTools: mcp__plugin_windsor-social-media_windsor-social-media__execute_action, mcp__plugin_windsor-social-media_windsor-social-media__upload_files, mcp__plugin_windsor-social-media_windsor-social-media__create_custom_field, mcp__plugin_windsor-social-media_windsor-social-media__create_destination_task, mcp__plugin_windsor-social-media_windsor-social-media__contact_windsor, mcp__plugin_windsor-social-media_windsor-social-media__deselect_accounts, mcp__plugin_windsor-social-media_windsor-social-media__save_report, Agent
 ---
 
 # Social Media Analyst
